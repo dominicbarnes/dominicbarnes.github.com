@@ -1,6 +1,7 @@
 Pokemon ID,Name,Variation,Variation Sort,Special,Region,National,Origin Mark,Ball,Quantity,Alpha,Gmax,GO Stamp,Icon URL
 bulbasaur,Bulbasaur,,,Starter,Kanto,0001,,great,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0001.png
 venusaur-male,Venusaur,Male,1,Starter,Kanto,0003,go,ultra,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0003.png
+venusaur-female,Venusaur,Female,2,Starter,Kanto,0003,clover,poke,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0003-f.png
 charmander,Charmander,,,Starter,Kanto,0004,go,poke,2,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0004.png
 charmander,Charmander,,,Starter,Kanto,0004,go,premier,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0004.png
 charizard,Charizard,,,Starter,Kanto,0006,go,great,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0006.png
@@ -45,9 +46,11 @@ graveler,Graveler,,1,,Kanto,0075,hisui,hisuian-ultra,2,FALSE,FALSE,FALSE,https:/
 ponyta,Ponyta,,1,,Kanto,0077,hisui,hisuian-poke,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0077.png
 ponyta,Ponyta,,1,,Kanto,0077,hisui,hisuian-ultra,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0077.png
 ponyta-galarian,Ponyta,Galarian,2,,Galar,0077,go,poke,6,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0077-1.png
+slowpoke,Slowpoke,,1,,Kanto,0079,go,ultra,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0079.png
 slowpoke,Slowpoke,,1,,Kanto,0079,paldea,premier,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0079.png
 slowbro,Slowbro,,1,,Kanto,0080,go,ultra,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0080.png
 doduo-male,Doduo,Male,1,,Kanto,0084,go,poke,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0084.png
+cloyster,Cloyster,,,,Kanto,0091,go,ultra,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0091.png
 gastly,Gastly,,,,Kanto,0092,go,poke,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0092.png
 gastly,Gastly,,,,Kanto,0092,hisui,hisuian-ultra,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0092.png
 gastly,Gastly,,,,Kanto,0092,za,premier,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0092.png
@@ -55,8 +58,11 @@ gastly,Gastly,,,,Kanto,0092,za,repeat,1,FALSE,FALSE,FALSE,https://pokejungle.net
 gengar,Gengar,,,,Kanto,0094,go,ultra,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0094.png
 gengar,Gengar,,,,Kanto,0094,pentagon,dusk,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0094.png
 voltorb-hisuian,Voltorb,Hisuian,2,,Hisui,0100,hisui,hisuian-great,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0100-1.png
+electrode-hisuian,Electrode,Hisuian,2,,Hisui,0101,hisui,jet,1,TRUE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0101-1.png
 lickitung,Lickitung,,,,Kanto,0108,hisui,hisuian-ultra,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0108.png
 chansey,Chansey,,,,Kanto,0113,lets-go,ultra,3,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0113.png
+tangela,Tangela,,,,Kanto,0114,galar,luxury,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0114.png
+tangela,Tangela,,,,Kanto,0114,go,ultra,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0114.png
 kangaskhan,Kangaskhan,,,,Kanto,0115,za,premier,7,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0115.png
 electabuzz,Electabuzz,,,,Kanto,0125,go,great,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0125.png
 electabuzz,Electabuzz,,,,Kanto,0125,go,ultra,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0125.png
@@ -73,6 +79,7 @@ eevee-male,Eevee,Male,1,,Kanto,0133,go,premier,1,FALSE,FALSE,TRUE,https://pokeju
 eevee-male,Eevee,Male,1,,Kanto,0133,za,premier,2,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0133.png
 eevee-female,Eevee,Female,2,,Kanto,0133,clover,poke,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0133-f.png
 vaporeon,Vaporeon,,,,Kanto,0134,go,poke,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0134.png
+vaporeon,Vaporeon,,,,Kanto,0134,go,ultra,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0134.png
 porygon,Porygon,,,,Kanto,0137,go,poke,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0137.png
 dratini,Dratini,,,,Kanto,0147,za,premier,1,TRUE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0147.png
 chikorita,Chikorita,,,Starter,Johto,0152,go,poke,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0152.png
@@ -95,7 +102,7 @@ murkrow-female,Murkrow,Female,2,,Johto,0198,paldea,premier,6,FALSE,FALSE,FALSE,h
 unown-y,Unown,Y,25,,Johto,0201,hisui,hisuian-ultra,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0201-24.png
 forretress,Forretress,,,,Johto,0205,paldea,premier,2,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0205.png
 dunsparce,Dunsparce,,,,Johto,0206,paldea,premier,11,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0206.png
-dunsparce,Dunsparce,,,,Johto,0206,paldea,quick,2,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0206.png
+dunsparce,Dunsparce,,,,Johto,0206,paldea,quick,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0206.png
 gligar-female,Gligar,Female,2,,Johto,0207,hisui,hisuian-poke,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0207-f.png
 heracross-male,Heracross,Male,1,,Johto,0214,go,premier,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0214.png
 sneasel-male,Sneasel,Male,1,,Johto,0215,go,poke,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0215.png
@@ -114,6 +121,7 @@ elekid,Elekid,,,Baby,Johto,0239,hisui,leaden,1,FALSE,FALSE,FALSE,https://pokejun
 larvitar,Larvitar,,,,Johto,0246,go,poke,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0246.png
 larvitar,Larvitar,,,,Johto,0246,paldea,premier,4,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0246.png
 tyranitar,Tyranitar,,,,Johto,0248,go,ultra,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0248.png
+linoone,Linoone,,1,,Hoenn,0264,go,poke,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0264.png
 beautifly-male,Beautifly,Male,1,,Hoenn,0267,hisui,hisuian-ultra,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0267.png
 cascoon,Cascoon,,,,Hoenn,0268,hisui,hisuian-poke,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0268.png
 dustox-male,Dustox,Male,1,,Hoenn,0269,go,poke,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0269.png
@@ -130,12 +138,13 @@ roselia-female,Roselia,Female,2,,Hoenn,0315,go,poke,1,FALSE,FALSE,TRUE,https://p
 carvanha,Carvanha,,,,Hoenn,0318,go,poke,4,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0318.png
 carvanha,Carvanha,,,,Hoenn,0318,go,ultra,5,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0318.png
 sharpedo,Sharpedo,,,,Hoenn,0319,go,poke,2,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0319.png
-sharpedo,Sharpedo,,,,Hoenn,0319,go,premier,3,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0319.png
+sharpedo,Sharpedo,,,,Hoenn,0319,go,premier,4,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0319.png
 wailmer,Wailmer,,,,Hoenn,0320,clover,dive,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0320.png
 numel-female,Numel,Female,2,,Hoenn,0322,paldea,premier,2,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0322-f.png
 spoink,Spoink,,,,Hoenn,0325,za,premier,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0325.png
 swablu,Swablu,,,,Hoenn,0333,go,great,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0333.png
 swablu,Swablu,,,,Hoenn,0333,go,poke,6,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0333.png
+crawdaunt,Crawdaunt,,,,Hoenn,0342,paldea,premier,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0342.png
 duskull,Duskull,,,,Hoenn,0355,go,poke,6,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0355.png
 dusclops,Dusclops,,,,Hoenn,0356,hisui,hisuian-ultra,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0356.png
 snorunt,Snorunt,,,,Hoenn,0361,za,premier,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0361.png
@@ -178,6 +187,7 @@ luxray-male,Luxray,Male,1,,Sinnoh,0405,hisui,gigaton,1,FALSE,FALSE,FALSE,https:/
 combee-male,Combee,Male,1,,Sinnoh,0415,hisui,feather,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0415.png
 combee-male,Combee,Male,1,,Sinnoh,0415,hisui,hisuian-heavy,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0415.png
 floatzel-male,Floatzel,Male,1,,Sinnoh,0419,clover,poke,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0419.png
+cherrim,Cherrim,,,,Sinnoh,0421,hisui,hisuian-ultra,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0421.png
 drifloon,Drifloon,,,,Sinnoh,0425,hisui,feather,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0425.png
 drifloon,Drifloon,,,,Sinnoh,0425,hisui,hisuian-ultra,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0425.png
 buneary,Buneary,,,,Sinnoh,0427,hisui,hisuian-ultra,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0427.png
@@ -187,8 +197,10 @@ mime-jr,Mime Jr.,,,Baby,Sinnoh,0439,go,poke,1,FALSE,FALSE,TRUE,https://pokejungl
 mime-jr,Mime Jr.,,,Baby,Sinnoh,0439,za,premier,2,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0439.png
 happiny,Happiny,,,Baby,Sinnoh,0440,hisui,hisuian-ultra,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0440.png
 chatot,Chatot,,,,Sinnoh,0441,hisui,jet,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0441.png
+gible-male,Gible,Male,1,,Sinnoh,0443,go,great,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0443.png
 gible-male,Gible,Male,1,,Sinnoh,0443,go,poke,3,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0443.png
 gible-female,Gible,Female,2,,Sinnoh,0443,go,poke,3,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0443-f.png
+gible-female,Gible,Female,2,,Sinnoh,0443,go,ultra,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0443-f.png
 munchlax,Munchlax,,,Baby,Sinnoh,0446,hisui,hisuian-poke,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0446.png
 riolu,Riolu,,,Baby,Sinnoh,0447,hisui,hisuian-ultra,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0447.png
 riolu,Riolu,,,Baby,Sinnoh,0447,paldea,premier,2,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0447.png
@@ -203,7 +215,9 @@ porygon-z,Porygon-Z,,,,Sinnoh,0474,go,poke,1,FALSE,FALSE,FALSE,https://pokejungl
 probopass,Probopass,,,,Sinnoh,0476,hisui,gigaton,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0476.png
 mesprit,Mesprit,,,Legendary,Sinnoh,0481,go,ultra,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0481.png
 dialga,Dialga,,,Legendary,Sinnoh,0483,go,premier,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0483.png
+giratina,Giratina,,1,Legendary,Sinnoh,0487,go,premier,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0487.png
 giratina,Giratina,,1,Legendary,Sinnoh,0487,paldea,premier,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0487.png
+darkrai,Darkrai,,,Mythical,Sinnoh,0491,go,premier,2,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0491.png
 snivy,Snivy,,,Starter,Unova,0495,go,great,2,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0495.png
 snivy,Snivy,,,Starter,Unova,0495,go,poke,4,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0495.png
 tepig,Tepig,,,Starter,Unova,0498,go,poke,3,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0498.png
@@ -211,12 +225,15 @@ oshawott,Oshawott,,,Starter,Unova,0501,go,poke,4,FALSE,FALSE,TRUE,https://pokeju
 samurott,Samurott,,1,Starter,Unova,0503,go,poke,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0503.png
 patrat,Patrat,,,,Unova,0504,za,great,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0504.png
 patrat,Patrat,,,,Unova,0504,za,premier,2,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0504.png
+panpour,Panpour,,,,Unova,0515,go,great,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0515.png
 audino,Audino,,,,Unova,0531,za,premier,3,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0531.png
 timburr,Timburr,,,,Unova,0532,go,poke,5,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0532.png
 sewaddle,Sewaddle,,,,Unova,0540,go,poke,2,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0540.png
 venipede,Venipede,,,,Unova,0543,za,premier,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0543.png
+basculin-red-stripe,Basculin,Red Stripe,1,,Unova,0550,go,great,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0550.png
 krokorok,Krokorok,,,,Unova,0552,za,premier,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0552.png
 scrafty,Scrafty,,,,Unova,0560,za,premier,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0560.png
+trubbish,Trubbish,,,,Unova,0568,go,premier,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0568.png
 trubbish,Trubbish,,,,Unova,0568,za,premier,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0568.png
 garbodor,Garbodor,,,,Unova,0569,za,premier,1,TRUE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0569.png
 reuniclus,Reuniclus,,,,Unova,0579,paldea,premier,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0579.png
@@ -224,11 +241,12 @@ vanillite,Vanillite,,,,Unova,0582,go,poke,6,FALSE,FALSE,TRUE,https://pokejungle.
 sawsbuck-autumn,Sawsbuck,Autumn,3,,Unova,0586,paldea,premier,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0586-2.png
 tynamo,Tynamo,,,,Unova,0602,go,poke,7,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0602.png
 stunfisk,Stunfisk,,1,,Unova,0618,za,premier,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0618.png
+mienshao,Mienshao,,,,Unova,0620,go,poke,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0620.png
 deino,Deino,,,,Unova,0633,go,poke,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0633.png
 hydreigon,Hydreigon,,,,Unova,0635,go,ultra,2,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0635.png
-kyurem,Kyurem,,,Legendary,Unova,0646,go,premier,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0646.png
+cobalion,Cobalion,,,Legendary,Unova,0638,go,ultra,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0638.png
+kyurem,Kyurem,,,Legendary,Unova,0646,go,premier,3,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0646.png
 chespin,Chespin,,,Starter,Kalos,0650,go,ultra,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0650.png
-fennekin,Fennekin,,,Starter,Kalos,0653,za,premier,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0653.png
 greninja,Greninja,,1,Starter,Kalos,0658,go,poke,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0658.png
 bunnelby,Bunnelby,,,,Kalos,0659,za,poke,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0659.png
 bunnelby,Bunnelby,,,,Kalos,0659,za,premier,2,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0659.png
@@ -264,6 +282,7 @@ sliggoo-hisuian,Sliggoo,Hisuian,2,,Hisui,0705,paldea,premier,1,FALSE,FALSE,FALSE
 klefki,Klefki,,,,Kalos,0707,go,poke,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0707.png
 phantump,Phantump,,,,Kalos,0708,za,premier,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0708.png
 gourgeist-large,Gourgeist,Large,3,,Kalos,0711,za,ultra,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0711-2.png
+bergmite,Bergmite,,,,Kalos,0712,go,poke,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0712.png
 noibat,Noibat,,,,Kalos,0714,go,poke,3,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0714.png
 noibat,Noibat,,,,Kalos,0714,za,premier,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0714.png
 rowlet,Rowlet,,,Starter,Alola,0722,go,poke,3,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0722.png
@@ -272,16 +291,22 @@ litten,Litten,,,Starter,Alola,0725,go,poke,3,FALSE,FALSE,TRUE,https://pokejungle
 popplio,Popplio,,,Starter,Alola,0728,go,poke,3,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0728.png
 pikipek,Pikipek,,,,Alola,0731,go,poke,3,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0731.png
 rockruff,Rockruff,,1,,Alola,0744,galar,premier,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0744.png
+araquanid,Araquanid,,,,Alola,0752,paldea,dive,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0752.png
 stufful,Stufful,,,,Alola,0759,go,poke,6,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0759.png
 stufful,Stufful,,,,Alola,0759,go,ultra,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0759.png
 bounsweet,Bounsweet,,,,Alola,0761,go,poke,3,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0761.png
 comfey,Comfey,,,,Alola,0764,paldea,luxury,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0764.png
 oranguru,Oranguru,,,,Alola,0765,go,ultra,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0765.png
 passimian,Passimian,,,,Alola,0766,go,ultra,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0766.png
+palossand,Palossand,,,,Alola,0770,go,ultra,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0770.png
+komala,Komala,,,,Alola,0775,go,great,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0775.png
 mimikyu,Mimikyu,,,,Alola,0778,paldea,premier,2,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0778.png
 mimikyu,Mimikyu,,,,Alola,0778,za,premier,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0778.png
 jangmo-o,Jangmo-o,,,,Alola,0782,go,poke,3,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0782.png
 tapu-bulu,Tapu Bulu,,,Legendary,Alola,0787,go,premier,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0787.png
+lunala,Lunala,,,Legendary,Alola,0792,paldea,premier,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0792.png
+buzzwole,Buzzwole,,,Ultra Beast,Alola,0794,go,premier,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0794.png
+necrozma,Necrozma,,,Legendary,Alola,0800,go,beast,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0800.png
 blacephalon,Blacephalon,,,Ultra Beast,Alola,0806,go,premier,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0806.png
 meltan,Meltan,,,Mythical,Alola,0808,go,ultra,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0808.png
 meltan,Meltan,,,Mythical,Alola,0808,lets-go,cherish,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0808.png
@@ -294,6 +319,7 @@ drednaw,Drednaw,,,,Galar,0834,paldea,premier,1,FALSE,FALSE,FALSE,https://pokejun
 silicobra,Silicobra,,,,Galar,0843,paldea,premier,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0843.png
 centiskorch,Centiskorch,,,,Galar,0851,galar,poke,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0851.png
 falinks,Falinks,,,,Galar,0870,za,premier,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0870.png
+duraludon,Duraludon,,,,Galar,0884,go,poke,1,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0884.png
 basculegion-male,Basculegion,Male,1,,Hisui,0902,hisui,wing,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0902.png
 basculegion-female,Basculegion,Female,2,,Hisui,0902,hisui,gigaton,1,FALSE,FALSE,FALSE,https://pokejungle.net/sprites/shiny/0902-f.png
 sprigatito,Sprigatito,,,Starter,Paldea,0906,go,poke,2,FALSE,FALSE,TRUE,https://pokejungle.net/sprites/shiny/0906.png
